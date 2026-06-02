@@ -51,18 +51,26 @@ export default function Navbar() {
         `}
       >
         <div className="max-w-7xl mx-auto px-6">
-          <div className="flex justify-between items-center h-20">
-            
+<div className="flex justify-between items-center min-h-[80px]">            
             {/* ================= LOGO & AUTHENTIC NAME (With Hover Scale) ================= */}
             <div
               className="flex items-center gap-4 cursor-pointer group"
               onClick={() => handleNavClick("/")}
             >
-              <img
-                src="/logo.avif"
-                alt="Ministry Of Coffee Affairs Logo"
-              className="h-20 w-auto object-contain transition-transform duration-300 hover:scale-105"
-              />
+  <img
+  src="/logo.avif"
+  alt="Ministry Of Coffee Affairs Logo"
+  className="
+    h-16
+    md:h-25
+    lg:h-30
+    w-auto
+    object-contain
+    transition-all
+    duration-300
+    hover:scale-105
+  "
+/>
               <div className="flex flex-col transition-transform duration-300 group-hover:translate-x-1">
                 <span className="text-xl md:text-2xl font-serif font-bold text-[#FFD700] leading-none tracking-widest uppercase drop-shadow-md">
                   Ministry Of Coffee Affairs
